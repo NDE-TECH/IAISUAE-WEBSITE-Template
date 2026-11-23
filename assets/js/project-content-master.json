@@ -12,7 +12,7 @@
     ],
     "significance": "This is one of the strongest projects because it combines a major refinery, advanced NDT and shutdown execution.",
     "sector": "Refinery & Petrochemical",
-    "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?q=88&w=1600&auto=format&fit=crop",
+    "image": "assets/Images/seo/inspection-hero.webp",
     "slug": "refinery-health-assessment-by-paut-and-tofd",
     "route": "projects/refinery-health-assessment-by-paut-and-tofd/",
     "canonical": "https://iaisuae.com/projects/refinery-health-assessment-by-paut-and-tofd/"
@@ -30,7 +30,7 @@
     ],
     "significance": "This carries strong relevance for refineries, petrochemical plants and process facilities in the UAE.",
     "sector": "Refinery & Petrochemical",
-    "image": "https://images.unsplash.com/photo-1565043666747-69f6646db940?q=88&w=1600&auto=format&fit=crop",
+    "image": "assets/Images/seo/piping-hero.webp",
     "slug": "in-service-reactor-and-piping-inspection",
     "route": "projects/in-service-reactor-and-piping-inspection/",
     "canonical": "https://iaisuae.com/projects/in-service-reactor-and-piping-inspection/"
@@ -48,7 +48,7 @@
     ],
     "significance": "This demonstrates specialized inspection technology beyond conventional ultrasonic thickness measurement.",
     "sector": "Refinery & Petrochemical",
-    "image": "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?q=88&w=1600&auto=format&fit=crop",
+    "image": "assets/Images/seo/piping-hero.webp",
     "slug": "emat-utg-of-refinery-equipment-and-piping",
     "route": "projects/emat-utg-of-refinery-equipment-and-piping/",
     "canonical": "https://iaisuae.com/projects/emat-utg-of-refinery-equipment-and-piping/"
@@ -66,7 +66,7 @@
     ],
     "significance": "This is highly relevant to UAE terminals, gas facilities and petroleum-storage operations.",
     "sector": "Refinery & Petrochemical",
-    "image": "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=88&w=1600&auto=format&fit=crop",
+    "image": "assets/Images/seo/tank-hero.webp",
     "slug": "advanced-ndt-at-an-lpg-terminal",
     "route": "projects/advanced-ndt-at-an-lpg-terminal/",
     "canonical": "https://iaisuae.com/projects/advanced-ndt-at-an-lpg-terminal/"
@@ -84,7 +84,7 @@
     ],
     "significance": "This project communicates innovation, restricted-access inspection and improved inspection safety.",
     "sector": "Refinery & Petrochemical",
-    "image": "https://images.unsplash.com/photo-1508444845599-5c89863b1c44?q=88&w=1600&auto=format&fit=crop",
+    "image": "assets/Images/seo/drone-hero.webp",
     "slug": "internal-and-external-drone-inspection",
     "route": "projects/internal-and-external-drone-inspection/",
     "canonical": "https://iaisuae.com/projects/internal-and-external-drone-inspection/"
@@ -102,7 +102,7 @@
     ],
     "significance": "This demonstrates the ability to inspect difficult and potentially hazardous internal spaces remotely.",
     "sector": "Power Generation",
-    "image": "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?q=88&w=1600&auto=format&fit=crop",
+    "image": "assets/Images/seo/drone-hero.webp",
     "slug": "coal-bunker-inspection-using-drone-technology",
     "route": "projects/coal-bunker-inspection-using-drone-technology/",
     "canonical": "https://iaisuae.com/projects/coal-bunker-inspection-using-drone-technology/"
@@ -120,7 +120,7 @@
     ],
     "significance": "RFET is a specialized electromagnetic inspection method and adds strong technical depth to the portfolio.",
     "sector": "Power Generation",
-    "image": "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?q=88&w=1600&auto=format&fit=crop",
+    "image": "assets/Images/seo/tubes-hero.webp",
     "slug": "remote-field-eddy-current-boiler-tube-inspection",
     "route": "projects/remote-field-eddy-current-boiler-tube-inspection/",
     "canonical": "https://iaisuae.com/projects/remote-field-eddy-current-boiler-tube-inspection/"
@@ -138,7 +138,7 @@
     ],
     "significance": "This represents large-scale tube-inspection capability applicable to power, desalination, petrochemical and process facilities.",
     "sector": "Power Generation",
-    "image": "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?q=88&w=1600&auto=format&fit=crop",
+    "image": "assets/Images/seo/thermal-hero.webp",
     "slug": "condenser-and-heat-exchanger-tube-inspection",
     "route": "projects/condenser-and-heat-exchanger-tube-inspection/",
     "canonical": "https://iaisuae.com/projects/condenser-and-heat-exchanger-tube-inspection/"
@@ -156,7 +156,7 @@
     ],
     "significance": "This is valuable because it demonstrates an alternative tube-inspection technology alongside ECT, RFET and IRIS.",
     "sector": "Power Generation",
-    "image": "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?q=88&w=1600&auto=format&fit=crop",
+    "image": "assets/Images/seo/thermal-hero.webp",
     "slug": "apr-inspection-of-hp-heater-and-condenser-tubes",
     "route": "projects/apr-inspection-of-hp-heater-and-condenser-tubes/",
     "canonical": "https://iaisuae.com/projects/apr-inspection-of-hp-heater-and-condenser-tubes/"
@@ -174,7 +174,7 @@
     ],
     "significance": "This showcases advanced weld examination in a high-temperature power-plant environment.",
     "sector": "Power Generation",
-    "image": "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?q=88&w=1600&auto=format&fit=crop",
+    "image": "assets/Images/seo/inspection-hero.webp",
     "slug": "paut-of-boiler-tube-and-piping-welds",
     "route": "projects/paut-of-boiler-tube-and-piping-welds/",
     "canonical": "https://iaisuae.com/projects/paut-of-boiler-tube-and-piping-welds/"
@@ -192,7 +192,7 @@
     ],
     "significance": "This has direct relevance to UAE refineries, tank farms, terminals and bulk-storage facilities.",
     "sector": "Refinery & Petrochemical",
-    "image": "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=88&w=1600&auto=format&fit=crop",
+    "image": "assets/Images/seo/tank-hero.webp",
     "slug": "annual-rope-access-inspection-of-storage-tanks",
     "route": "projects/annual-rope-access-inspection-of-storage-tanks/",
     "canonical": "https://iaisuae.com/projects/annual-rope-access-inspection-of-storage-tanks/"
@@ -210,7 +210,7 @@
     ],
     "significance": "This demonstrates the Group’s ability to integrate inspection, access and maintenance support.",
     "sector": "Refinery & Petrochemical",
-    "image": "https://images.unsplash.com/photo-1513828583688-c52646db42da?q=88&w=1600&auto=format&fit=crop",
+    "image": "assets/Images/seo/asset-hero.webp",
     "slug": "fire-water-system-maintenance-by-rope-access",
     "route": "projects/fire-water-system-maintenance-by-rope-access/",
     "canonical": "https://iaisuae.com/projects/fire-water-system-maintenance-by-rope-access/"
@@ -228,7 +228,7 @@
     ],
     "significance": "This is the most suitable authentic marine project for replacing the unsupported hull and ballast-tank project currently displayed.",
     "sector": "Marine",
-    "image": "https://iaisindia.com/wp-content/uploads/2022/06/Marine-NDT-Inspection-and-UTM-Survey-Company-11.jpeg",
+    "image": "assets/Images/seo/marine-hero.webp",
     "slug": "marine-upper-deck-equipment-load-testing",
     "route": "projects/marine-upper-deck-equipment-load-testing/",
     "canonical": "https://iaisuae.com/projects/marine-upper-deck-equipment-load-testing/"
@@ -246,7 +246,7 @@
     ],
     "significance": "This supports IAIS UAE’s lifting-equipment, statutory inspection and industrial-safety positioning.",
     "sector": "Power Generation",
-    "image": "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?q=88&w=1600&auto=format&fit=crop",
+    "image": "assets/Images/seo/pressure-hero.webp",
     "slug": "lifting-equipment-and-pressure-vessel-certification",
     "route": "projects/lifting-equipment-and-pressure-vessel-certification/",
     "canonical": "https://iaisuae.com/projects/lifting-equipment-and-pressure-vessel-certification/"
@@ -264,7 +264,7 @@
     ],
     "significance": "This is important because it demonstrates capability beyond inspection and supports the proposed UAE PWHT business activity.",
     "sector": "PWHT & Thermal",
-    "image": "https://iaisindia.com/wp-content/uploads/2022/09/Our-team-performing-PWHT-of-Large-Impeller-at-Howden-India..jpg",
+    "image": "assets/Images/seo/pwht-hero.webp",
     "slug": "pwht-of-splitter-columns",
     "route": "projects/pwht-of-splitter-columns/",
     "canonical": "https://iaisuae.com/projects/pwht-of-splitter-columns/"
@@ -282,7 +282,7 @@
     ],
     "significance": "This demonstrates the ability to mobilize personnel and equipment for time-critical refinery shutdowns.",
     "sector": "Refinery & Petrochemical",
-    "image": "https://images.unsplash.com/photo-1513828583688-c52646db42da?q=88&w=1600&auto=format&fit=crop",
+    "image": "assets/Images/seo/ndt-hero.webp",
     "slug": "shutdown-ndt-services",
     "route": "projects/shutdown-ndt-services/",
     "canonical": "https://iaisuae.com/projects/shutdown-ndt-services/"
@@ -300,7 +300,7 @@
     ],
     "significance": "This provides strong statutory and mechanical-integrity credentials.",
     "sector": "Refinery & Petrochemical",
-    "image": "https://images.unsplash.com/photo-1565043666747-69f6646db940?q=88&w=1600&auto=format&fit=crop",
+    "image": "assets/Images/seo/pressure-hero.webp",
     "slug": "pressure-vessel-inspection-and-certification",
     "route": "projects/pressure-vessel-inspection-and-certification/",
     "canonical": "https://iaisuae.com/projects/pressure-vessel-inspection-and-certification/"
@@ -318,7 +318,7 @@
     ],
     "significance": "This clearly communicates quantitative corrosion assessment of high-temperature assets.",
     "sector": "Power Generation",
-    "image": "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?q=88&w=1600&auto=format&fit=crop",
+    "image": "assets/Images/seo/asset-hero.webp",
     "slug": "corrosion-mapping-of-boiler-water-wall-tubes",
     "route": "projects/corrosion-mapping-of-boiler-water-wall-tubes/",
     "canonical": "https://iaisuae.com/projects/corrosion-mapping-of-boiler-water-wall-tubes/"

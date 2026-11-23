@@ -1,0 +1,18 @@
+/* IAIS sub-service imagery and icon layout fixes — 2026-11-19 */
+.service-overview img, .service-overview-image img,
+.service-detail img, .service-image img,
+.service-visual img, .service-hero img {
+  max-width:100%; height:auto; object-position:center center;
+}
+.category-icon, .category-card .category-icon {
+  display:inline-flex; align-items:center; justify-content:center;
+  flex-shrink:0; width:58px; height:58px; line-height:1;
+}
+.category-card .category-icon svg {
+  display:block; width:30px; height:30px; max-width:100%; max-height:100%;
+  fill:none; stroke:currentColor;
+}
+@media(max-width:640px){
+  .category-icon, .category-card .category-icon {width:48px;height:48px;}
+  .category-card .category-icon svg {width:26px;height:26px;}
+}

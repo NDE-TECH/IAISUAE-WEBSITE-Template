@@ -90,18 +90,18 @@
 <link
   rel="icon"
   type="image/png"
-  href="https://iaisindia.com/wp-content/uploads/2026/07/fav.png"
+  href="/assets/Images/fav.png"
 >
 
 <link
   rel="shortcut icon"
   type="image/png"
-  href="https://iaisindia.com/wp-content/uploads/2026/07/fav.png"
+  href="/assets/Images/fav.png"
 >
 
 <link
   rel="apple-touch-icon"
-  href="https://iaisindia.com/wp-content/uploads/2026/07/fav.png"
+  href="/assets/Images/fav.png"
 >
 
 
@@ -141,12 +141,12 @@
 
 <meta
   property="og:image"
-  content="https://iaisuae.com/images/og/iais-uae-clients.jpg"
+  content="https://iaisuae.com/assets/Images/stock/og/asset-integrity-og.jpg"
 >
 
 <meta
   property="og:image:secure_url"
-  content="https://iaisuae.com/images/og/iais-uae-clients.jpg"
+  content="https://iaisuae.com/assets/Images/stock/og/asset-integrity-og.jpg"
 >
 
 <meta
@@ -166,7 +166,7 @@
 
 <meta
   property="og:image:alt"
-  content="IAIS UAE clients and industrial inspection partnerships"
+  content="Illustrative industrial machinery inspection for IAIS UAE"
 >
 
 
@@ -191,12 +191,12 @@
 
 <meta
   name="twitter:image"
-  content="https://iaisuae.com/images/og/iais-uae-clients.jpg"
+  content="https://iaisuae.com/assets/Images/stock/og/asset-integrity-og.jpg"
 >
 
 <meta
   name="twitter:image:alt"
-  content="IAIS UAE clients and industry partnerships"
+  content="IAIS UAE – Asset industrial inspection and engineering"
 >
 
 
@@ -338,33 +338,71 @@ header .btn-primary{
     font-size:17px;
 }
 
-/* Client logo cards */
-.clients-page .clients-track{
-    gap:30px;
-    padding:25px 0;
+/* Selected Organizations Served: elegant two-column directory, not a marquee. */
+.clients-page .clients-showcase {
+    background:linear-gradient(180deg,#F7FAFC 0%,#FFFFFF 100%);
 }
-
-.clients-page .client-logo{
-    min-width:220px;
-    height:110px;
-    display:flex;
+.clients-page .clients-showcase .section-head {
+    margin-bottom:38px;
+}
+.clients-page .clients-directory {
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:0 44px;
+    width:100%;
+    border-top:1px solid #DFE9EF;
+}
+.clients-page .client-directory-row {
+    display:grid;
+    grid-template-columns:46px minmax(0,1fr) 8px;
     align-items:center;
-    justify-content:center;
-    background:#fff;
-    border-radius:14px;
-    border:1px solid #E6EDF2;
-    box-shadow:0 10px 25px rgba(0,0,0,.05);
-    font-size:22px;
-    font-weight:700;
-    color:#003B5C;
-    transition:.35s;
-    opacity:1;
+    gap:18px;
+    min-width:0;
+    min-height:99px;
+    padding:20px 10px;
+    border-bottom:1px solid #DFE9EF;
+    background:transparent;
+    transition:background-color .25s ease,padding-left .25s ease;
 }
-
-.clients-page .client-logo:hover{
-    transform:translateY(-8px);
-    border-color:#00A3A3;
-    box-shadow:0 20px 45px rgba(0,59,92,.15);
+.clients-page .client-directory-row:hover {
+    background:rgba(0,163,163,.055);
+    padding-left:18px;
+}
+.clients-page .client-directory-number {
+    display:grid;
+    place-items:center;
+    width:44px;
+    height:44px;
+    border:1px solid #D4E7E9;
+    border-radius:12px;
+    background:#EAF7F7;
+    color:#008C94;
+    font:700 12px/1 'Space Mono',monospace;
+}
+.clients-page .client-directory-name {
+    display:block;
+    min-width:0;
+    font:700 clamp(15px,1.25vw,18px)/1.5 'Inter',sans-serif;
+    color:#003B5C;
+    letter-spacing:-.015em;
+    overflow-wrap:anywhere;
+    white-space:normal;
+}
+.clients-page .client-directory-mark {
+    width:7px;
+    height:7px;
+    border-radius:50%;
+    background:#E5B34B;
+}
+@media(max-width:800px) {
+    .clients-page .clients-directory {grid-template-columns:1fr;gap:0;}
+    .clients-page .clients-showcase .section-head {margin-bottom:24px;}
+    .clients-page .client-directory-row {min-height:83px;padding:17px 4px;}
+}
+@media(max-width:430px) {
+    .clients-page .client-directory-row {grid-template-columns:38px minmax(0,1fr) 7px;gap:13px;}
+    .clients-page .client-directory-number {width:38px;height:38px;border-radius:10px;}
+    .clients-page .client-directory-name {font-size:15px;}
 }
 
 /* Sector cards */
@@ -476,12 +514,6 @@ header .btn-primary{
 
 @media(max-width:768px){
 
-.clients-page .client-logo{
-    min-width:170px;
-    height:90px;
-    font-size:18px;
-}
-
 .clients-page .section-head h2{
     font-size:32px;
 }
@@ -502,7 +534,7 @@ header .btn-primary{
 
 <div id="site-header"></div>
 
-<section class="page-hero" style="background-image:url('https://images.unsplash.com/photo-1544376798-89aa6b82c6df?q=80&w=1600&auto=format&fit=crop');">
+<section class="page-hero" style="background-image:url('/assets/Images/stock/asset-integrity.jpg');">
   <div class="container">
     <div class="breadcrumb"><a href="index.html">Home</a> / Clients</div>
     <h1>Trusted by national and international operators</h1>
@@ -510,14 +542,14 @@ header .btn-primary{
   </div>
 </section>
 
-<section>
+<section class="clients-showcase">
   <div class="container">
     <div class="section-head center reveal" style="margin-left:auto;margin-right:auto;">
       <div class="eyebrow">IAIS GROUP CLIENT EXPERIENCE*</div>
-      <h2> Selected Organizations Served</h2>
+      <h2>Selected Organizations Served</h2>
     </div>
+    <div class="clients-directory" id="clientsTrack" role="list"></div>
   </div>
-  <div class="clients-marquee"><div class="clients-track" id="clientsTrack"></div></div>
 </section>
 
 <section class="alt-bg">
@@ -555,7 +587,7 @@ header .btn-primary{
         <a href="contact.html" class="btn btn-dark" style="margin-top:32px;">Become a Client</a>
       </div>
       <div class="why-visual reveal">
-        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=1200&auto=format&fit=crop" alt="IAIS UAE client site visit">
+        <img src="/assets/Images/stock/asset-integrity.jpg" alt="IAIS UAE client site visit" width="1600" height="1000" decoding="async">
         <div class="why-badge-card">
           <svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
           <div><b>10+ National &amp; Regional Operators</b><span>Active framework agreements across the GCC</span></div>
@@ -583,7 +615,24 @@ header .btn-primary{
 <script src="assets/js/data.js"></script>
 <script src="assets/js/common.js"></script>
 <script>
-document.getElementById('clientsTrack').innerHTML = [...CLIENTS, ...CLIENTS].map(c => `<span class="client-logo">${c}</span>`).join('');
+// Render each existing client once in a readable, numbered directory.
+const clientDirectory = document.getElementById('clientsTrack');
+CLIENTS.forEach((client, i) => {
+  const row = document.createElement('div');
+  row.className = 'client-directory-row';
+  row.setAttribute('role', 'listitem');
+  const number = document.createElement('span');
+  number.className = 'client-directory-number';
+  number.textContent = String(i + 1).padStart(2, '0');
+  const name = document.createElement('span');
+  name.className = 'client-directory-name';
+  name.textContent = typeof client === 'string' ? client : (client.name || client.label || '');
+  const mark = document.createElement('span');
+  mark.className = 'client-directory-mark';
+  mark.setAttribute('aria-hidden', 'true');
+  row.append(number, name, mark);
+  clientDirectory.appendChild(row);
+});
 
 document.getElementById('sectorGrid').innerHTML = SECTORS.map(s => `
   <div class="sector-item"><div class="si">${ic(s.icon)}</div><span>${s.label}</span></div>`).join('');

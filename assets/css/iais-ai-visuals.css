@@ -1,0 +1,10 @@
+/* IAIS industrial visuals: scoped to services.html only. */
+.iais-ai-video-block{background:#f1f7f9;padding:38px 0 46px;border-top:1px solid #e1e9ee;border-bottom:1px solid #e1e9ee}
+.iais-ai-video-inner{display:grid;grid-template-columns:minmax(0,0.9fr) minmax(0,1.2fr);align-items:center;gap:32px}
+.iais-ai-video-kicker{display:block;color:#008d95;font-size:12px;letter-spacing:.12em;font-weight:800;margin-bottom:10px}
+.iais-ai-video-copy h2{font-size:clamp(25px,3vw,38px);line-height:1.18;color:#07364b;margin:0 0 14px}
+.iais-ai-video-copy p{margin:0 0 12px;line-height:1.65;color:#425b6d}
+.iais-ai-video-copy .iais-ai-disclosure{font-size:12px;color:#637482}
+.iais-ai-video-media{border-radius:20px;overflow:hidden;box-shadow:0 16px 42px rgba(0,45,70,.14);background:#062b41;aspect-ratio:16/9}
+.iais-ai-video-media video{display:block;width:100%;height:100%;object-fit:cover}
+@media (max-width:820px){.iais-ai-video-inner{grid-template-columns:1fr}.iais-ai-video-block{padding:28px 0}.iais-ai-video-inner{gap:18px}}

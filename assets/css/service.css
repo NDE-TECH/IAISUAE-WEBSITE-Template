@@ -2321,3 +2321,38 @@ button{color:inherit}
   }
 
 }
+
+/* IAIS UAE 2026-11: Show complete technical illustrations instead of cropping labels.
+   Applies only to unique subpage visuals; photographic category cards are unchanged. */
+.detail-media img[src*="/unique-subpages/"] {
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  max-height: none !important;
+  object-fit: contain !important;
+  object-position: center center !important;
+}
+.detail-media:has(img[src*="/unique-subpages/"]) {
+  background: #002c40;
+}
+/* The user-supplied offshore photograph should also remain uncropped. */
+.detail-media img[src*="/original-web/"] {
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  max-height: none !important;
+  object-fit: contain !important;
+}
+
+/* IAIS UAE · Category 01 unique asset integrity illustrations */
+.subservice-item .subservice-unique-icon{
+  width:40px;height:40px;flex:0 0 40px;object-fit:contain;
+  margin-right:10px;border-radius:50%;
+}
+.detail-media img[src*="/assets/Images/category-01/"]{
+  width:100%;height:auto;aspect-ratio:8/5;object-fit:contain;
+  display:block;background:#0b3047;
+}
+@media(max-width:680px){
+  .subservice-item .subservice-unique-icon{width:30px;height:30px;flex-basis:30px;margin-right:5px;}
+}

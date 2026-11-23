@@ -51,42 +51,42 @@ const SERVICES = [
    points:['Weld and material integrity verification to ASME / API / ISO codes','Portable digital radiography for fast, safe turnaround','Phased array &amp; TOFD for complex weld geometries','Fully traceable digital reporting with photographic evidence']},
   {icon:'rope', title:'Rope Access', short:'IRATA-certified technicians reaching difficult structures without scaffolding, minimising downtime and cost.',
    desc:'IRATA-certified rope access technicians give you inspection and maintenance access to flare stacks, tank shells, columns and offshore structures without the cost, footprint or lead-time of scaffolding — cutting access-related downtime dramatically while maintaining full HSE compliance.',
-   img:'https://iaisindia.com/wp-content/uploads/2023/03/ONE-OF-OUR-IRATA-APPROVED-ROPE-CREW-PERFORMING-NDT-INSPECTION-@-NIPPON-STEEL-HAZIRA-SURAT-INDIA-IN-GAS-HOLDER..jpeg',
+   img:'assets/Images/seo/inspection-hero.webp',
    tags:['IRATA L1-L3','Confined Space','Working at Height'],
    points:['Rapid mobilisation with minimal site footprint','Combined access + NDT technicians for single-visit efficiency','Confined-space and rescue-certified crews','Full rigging plans and JSA before every deployment']},
   {icon:'drone', title:'Drone Inspection', short:'High-resolution aerial and thermal inspection of flare stacks, tanks and offshore structures.',
    desc:'Our licensed UAV pilots capture high-resolution visual and thermal imagery of flare stacks, tank roofs, pipe racks and offshore platforms — reaching areas that would otherwise require shutdown or hazardous manned access, with data delivered as an annotated digital report.',
-   img:'https://images.unsplash.com/photo-1508444845599-5c89863b1c44?q=80&w=900&auto=format&fit=crop',
+   img:'assets/Images/seo/inspection-hero.webp',
    tags:['Visual','Thermal','Live Flare Survey','3D Mapping'],
    points:['Inspection of live flare stacks without shutdown','Thermal imaging for insulation and hot-spot detection','High-resolution 4K visual defect mapping','GIS-tagged reporting integrated with asset registers']},
   {icon:'flame', title:'PWHT', short:'Post-weld heat treatment services ensuring stress relief and metallurgical integrity of critical welds.',
    desc:'Post-Weld Heat Treatment relieves residual stress and restores metallurgical stability in critical welds. Our crews design and execute PWHT cycles with calibrated thermocouples and continuous chart-recorded monitoring to meet exact code requirements.',
-   img:'https://iaisindia.com/wp-content/uploads/2022/09/Our-team-performing-PWHT-of-Large-Impeller-at-Howden-India..jpg',
+   img:'assets/Images/seo/inspection-hero.webp',
    tags:['Local PWHT','Furnace PWHT','Chart Recording'],
    points:['Resistance and induction heating systems','Calibrated multi-point thermocouple control','Chart-recorded, code-compliant thermal cycles','On-site and workshop-based treatment options']},
   {icon:'thermo', title:'Heat Treatment', short:'Controlled thermal processing for hardness, stress relief and material property optimisation.',
    desc:'From annealing to normalising and hardening, our heat treatment programmes are engineered to deliver precise material properties for fabrication and repair work, backed by full documentation for QA/QC and client audit requirements.',
-   img:'https://iaisindia.com/wp-content/uploads/2022/12/OUR-TEAM-IS-CONDUCTING-POST-WELD-HEAT-TREATMENT-PROCESS-at-TOSHIBA-JSW-POWER-SYSTEMS-INDIA-PVT-LTD.jpeg',
+   img:'assets/Images/seo/inspection-hero.webp',
    tags:['Annealing','Normalising','Hardening','Tempering'],
    points:['Controlled heating and cooling rate management','Hardness verification pre- and post-treatment','Compliance with ASME, API and client specifications','Detailed thermal cycle documentation']},
   {icon:'shield', title:'Asset Integrity', short:'Risk-based inspection (RBI) and integrity management programmes across the asset lifecycle.',
    desc:'We build risk-based inspection (RBI) frameworks that prioritise inspection effort where it matters most — combining probability and consequence of failure analysis to extend asset life while keeping regulatory compliance and safety front and centre.',
-   img:'https://images.unsplash.com/photo-1611273426858-450d8e3c9fce?q=80&w=900&auto=format&fit=crop',
+   img:'assets/Images/seo/inspection-hero.webp',
    tags:['RBI','Fitness-for-Service','Life Extension'],
    points:['API 580/581-aligned risk-based inspection planning','Fitness-for-service assessments to API 579','Integrity operating windows and KPI dashboards','Long-term asset life extension strategy']},
   {icon:'chart', title:'Corrosion Monitoring', short:'Real-time and periodic corrosion assessment protecting pipelines, vessels and structures.',
    desc:'Corrosion is the single biggest driver of unplanned downtime in process industries. Our monitoring programmes combine UT thickness mapping, corrosion coupons and real-time probes to track degradation trends before they become integrity threats.',
-   img:'https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?q=80&w=900&auto=format&fit=crop',
+   img:'assets/Images/seo/inspection-hero.webp',
    tags:['UT Mapping','Coupons','ER Probes','Trend Analysis'],
    points:['Automated ultrasonic corrosion mapping','Corrosion coupon installation and analysis','Real-time electrical resistance (ER) probe monitoring','Long-term degradation trend reporting']},
   {icon:'scale', title:'Mechanical Testing', short:'Tensile, impact, hardness and bend testing performed to international material standards.',
    desc:'Our accredited laboratory performs destructive mechanical testing — tensile, impact (Charpy), hardness and bend testing — to verify that materials and welds meet the mechanical properties specified by design codes and project specifications.',
-   img:'https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?q=80&w=900&auto=format&fit=crop',
+   img:'assets/Images/seo/inspection-hero.webp',
    tags:['Tensile','Charpy Impact','Hardness','Bend Test'],
    points:['Tensile and yield strength verification','Charpy V-notch impact testing at temperature','Macro/micro hardness surveys','Guided bend and fillet weld break tests']},
   {icon:'micro', title:'Metallurgical Services', short:'Failure analysis, metallography and material verification from our accredited laboratory.',
    desc:'When something fails, our metallurgists find out why. Combining metallography, positive material identification (PMI) and root-cause failure analysis, we give clients the evidence needed to prevent recurrence and satisfy regulatory investigations.',
-   img:'https://iaisindia.com/wp-content/uploads/2026/08/Metallurgy-services-scaled-1.jpeg',
+   img:'assets/Images/seo/inspection-hero.webp',
    tags:['Failure Analysis','PMI','Metallography'],
    points:['Root-cause failure analysis and reporting','Positive Material Identification (PMI) on site','Metallographic replication and lab sectioning','Weld procedure qualification support']},
 ];
@@ -95,28 +95,28 @@ const SERVICES = [
    INDUSTRIES
    ============================================================ */
 const INDUSTRIES = [
-  {icon:'oil', img:'https://iaisindia.com/wp-content/uploads/2022/12/JOB-DONE-The-Maintenance-project-using-Rope-IRATA-technique-has-been-successful-completed-as-per-scope-of-work-client-Digboi-RefineryIndian-Oil-Corporation-Limited-Assam-India.jpeg', title:'Oil & Gas',
+  {icon:'oil', img:'assets/Images/seo/oil-hero.webp', title:'Oil & Gas',
    desc:'From upstream wellheads to downstream refining, we deliver full-scope NDT, corrosion monitoring and integrity programmes engineered for high-pressure, high-consequence assets.',
    points:['Refinery turnaround inspection','Pipeline integrity &amp; corrosion mapping','Wellhead &amp; pressure vessel testing']},
-  {icon:'flame', img:'https://images.unsplash.com/photo-1611273426858-450d8e3c9fce?q=80&w=900&auto=format&fit=crop', title:'Petrochemical',
+  {icon:'flame', img:'assets/Images/seo/petrochemical-hero.webp', title:'Petrochemical',
    desc:'Complex process units and reactive chemistries demand rigorous inspection. We support petrochemical plants with RBI programmes and shutdown-critical NDT.',
    points:['Reactor &amp; column inspection','Turnaround planning support','PWHT for critical process piping']},
-  {icon:'ship', img:'https://iaisindia.com/wp-content/uploads/2022/06/Marine-NDT-Inspection-and-UTM-Survey-Company-11.jpeg', title:'Marine',
+  {icon:'ship', img:'assets/Images/seo/petrochemical-hero.webp', title:'Marine',
    desc:'Hull, ballast tank and structural inspection for tankers, bulk carriers and support vessels, delivered by class-familiar surveyors.',
    points:['Hull thickness gauging','Ballast tank condition surveys','Class society liaison support']},
-  {icon:'rig', img:'https://iaisindia.com/wp-content/uploads/2026/08/Holstein_at_Dusk-1-scaled.jpg', title:'Offshore',
+  {icon:'rig', img:'assets/Images/seo/marine-hero.webp', title:'Offshore',
    desc:'Rope-access and drone-enabled inspection of platforms, jackets and risers, minimising the need for costly offshore shutdowns.',
    points:['Topside &amp; jacket structural inspection','Riser &amp; pipeline integrity','Live flare stack drone survey']},
-  {icon:'bolt', img:'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?q=80&w=900&auto=format&fit=crop', title:'Power Plants',
+  {icon:'bolt', img:'assets/Images/seo/offshore-hero.webp', title:'Power Plants',
    desc:'Boiler tube integrity, turbine component testing and RBI programmes that keep generation assets running reliably.',
    points:['Boiler tube RBI programmes','Turbine &amp; generator component NDT','Heat exchanger inspection']},
-  {icon:'building', img:'https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=900&auto=format&fit=crop', title:'Construction',
+  {icon:'building', img:'assets/Images/seo/power-hero.webp', title:'Construction',
    desc:'Structural steel and weld verification for major construction projects, ensuring compliance before handover.',
    points:['Structural weld inspection','Pre-handover integrity certification','Mechanical testing of structural materials']},
-  {icon:'cog', img:'https://iaisindia.com/wp-content/uploads/2026/08/mauafacturing-1-1.png', title:'Manufacturing',
+  {icon:'cog', img:'assets/Images/seo/construction-hero.webp', title:'Manufacturing',
    desc:'In-process and final inspection for fabricators and OEMs, protecting quality before products leave the shop floor.',
    points:['In-process weld inspection','Final product NDT &amp; PMI','Material traceability support']},
-  {icon:'leaf', img:'https://images.unsplash.com/photo-1466611653911-95081537e5b7?q=80&w=900&auto=format&fit=crop', title:'Renewable Energy',
+  {icon:'leaf', img:'assets/Images/seo/manufacturing-hero.webp', title:'Renewable Energy',
    desc:'Blade, tower and foundation inspection support for wind and solar assets entering a fast-growing regional sector.',
    points:['Wind turbine tower &amp; foundation NDT','Solar structure integrity checks','Balance-of-plant inspection']},
 ];
@@ -136,15 +136,15 @@ const PROCESS = [
    PROJECTS
    ============================================================ */
 const PROJECTS = [
-  {img:'https://images.unsplash.com/photo-1516937941344-00b4e0337589?q=80&w=900&auto=format&fit=crop', tag:'Oil & Gas', title:'Refinery Turnaround NDT', desc:'Full-scope UT/RT inspection during a scheduled refinery turnaround.', challenge:'6-week turnaround window with zero tolerance for schedule slippage.', loc:'Ruwais, UAE', dur:'6 Weeks'},
-  {img:'https://iaisindia.com/wp-content/uploads/2026/08/ai-generated-two-men-standing-on-top-of-a-tall-building-free-photo.jpeg', tag:'Offshore', title:'Platform Rope Access Survey', desc:'Structural integrity survey across three offshore production platforms.', challenge:'Access to jacket splash-zone members without vessel shutdown.', loc:'Arabian Gulf', dur:'4 Weeks'},
-  {img:'https://iaisindia.com/wp-content/uploads/2022/06/Marine-NDT-Inspection-and-UTM-Survey-Company-11.jpeg', tag:'Marine', title:'Hull & Ballast Tank Inspection', desc:'Thickness gauging and visual inspection for a VLCC tanker fleet.', challenge:'Confined-space entry across 14 ballast tanks in dry-dock.', loc:'Jebel Ali, UAE', dur:'3 Weeks'},
-  {img:'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?q=80&w=900&auto=format&fit=crop', tag:'Power', title:'Boiler Tube Integrity Programme', desc:'Risk-based inspection programme for combined-cycle power plant boilers.', challenge:'Thousands of tube welds to prioritise under a fixed outage budget.', loc:'Taweelah, UAE', dur:'8 Weeks'},
-  {img:'https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?q=80&w=900&auto=format&fit=crop', tag:'Oil & Gas', title:'Pipeline Corrosion Mapping', desc:'Automated UT corrosion mapping across a 40km cross-country pipeline.', challenge:'Mapping wall-loss trends across varied terrain and coating conditions.', loc:'Fujairah, UAE', dur:'5 Weeks'},
-  {img:'https://images.unsplash.com/photo-1607252650355-f7fd0460ccdb?q=80&w=900&auto=format&fit=crop', tag:'Offshore', title:'Drone Flare Stack Survey', desc:'Thermal and visual drone inspection of live flare stack structures.', challenge:'Inspecting a live flare without process interruption.', loc:'Das Island, UAE', dur:'1 Week'},
-  {img:'https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=900&auto=format&fit=crop', tag:'Oil & Gas', title:'Storage Tank Floor Scan', desc:'Robotic MFL floor scanning for above-ground crude storage tanks.', challenge:'Scanning 10 tank floors while keeping farm throughput unaffected.', loc:'Abu Dhabi, UAE', dur:'7 Weeks'},
-  {img:'https://iaisindia.com/wp-content/uploads/2022/06/Marine-NDT-Inspection-and-UTM-Survey-Company-11.jpeg', tag:'Marine', title:'FPSO Structural Survey', desc:'Class-aligned structural and coating condition survey aboard an FPSO.', challenge:'Coordinating access across a live production vessel.', loc:'Arabian Gulf', dur:'5 Weeks'},
-  {img:'https://iaisindia.com/wp-content/uploads/2026/08/Heat-treatment-1.png', tag:'Power', title:'Heat Exchanger Bundle Inspection', desc:'Eddy current testing of heat exchanger tube bundles.', challenge:'Screening 12,000+ tubes within a 10-day outage window.', loc:'Jebel Ali, UAE', dur:'10 Days'},
+  {img:'assets/Images/seo/oil-hero.webp', tag:'Oil & Gas', title:'Refinery Turnaround NDT', desc:'Full-scope UT/RT inspection during a scheduled refinery turnaround.', challenge:'6-week turnaround window with zero tolerance for schedule slippage.', loc:'Ruwais, UAE', dur:'6 Weeks'},
+  {img:'assets/Images/seo/inspection-hero.webp', tag:'Offshore', title:'Platform Rope Access Survey', desc:'Structural integrity survey across three offshore production platforms.', challenge:'Access to jacket splash-zone members without vessel shutdown.', loc:'Arabian Gulf', dur:'4 Weeks'},
+  {img:'assets/Images/seo/offshore-hero.webp', tag:'Marine', title:'Hull & Ballast Tank Inspection', desc:'Thickness gauging and visual inspection for a VLCC tanker fleet.', challenge:'Confined-space entry across 14 ballast tanks in dry-dock.', loc:'Jebel Ali, UAE', dur:'3 Weeks'},
+  {img:'assets/Images/seo/marine-hero.webp', tag:'Power', title:'Boiler Tube Integrity Programme', desc:'Risk-based inspection programme for combined-cycle power plant boilers.', challenge:'Thousands of tube welds to prioritise under a fixed outage budget.', loc:'Taweelah, UAE', dur:'8 Weeks'},
+  {img:'assets/Images/seo/tubes-hero.webp', tag:'Oil & Gas', title:'Pipeline Corrosion Mapping', desc:'Automated UT corrosion mapping across a 40km cross-country pipeline.', challenge:'Mapping wall-loss trends across varied terrain and coating conditions.', loc:'Fujairah, UAE', dur:'5 Weeks'},
+  {img:'assets/Images/seo/corrosion-hero.webp', tag:'Offshore', title:'Drone Flare Stack Survey', desc:'Thermal and visual drone inspection of live flare stack structures.', challenge:'Inspecting a live flare without process interruption.', loc:'Das Island, UAE', dur:'1 Week'},
+  {img:'assets/Images/seo/drone-hero.webp', tag:'Oil & Gas', title:'Storage Tank Floor Scan', desc:'Robotic MFL floor scanning for above-ground crude storage tanks.', challenge:'Scanning 10 tank floors while keeping farm throughput unaffected.', loc:'Abu Dhabi, UAE', dur:'7 Weeks'},
+  {img:'assets/Images/seo/tank-hero.webp', tag:'Marine', title:'FPSO Structural Survey', desc:'Class-aligned structural and coating condition survey aboard an FPSO.', challenge:'Coordinating access across a live production vessel.', loc:'Arabian Gulf', dur:'5 Weeks'},
+  {img:'assets/Images/seo/offshore-hero.webp', tag:'Power', title:'Heat Exchanger Bundle Inspection', desc:'Eddy current testing of heat exchanger tube bundles.', challenge:'Screening 12,000+ tubes within a 10-day outage window.', loc:'Jebel Ali, UAE', dur:'10 Days'},
 ];
 
 /* ============================================================
@@ -350,7 +350,7 @@ const ARTICLES = [
 {
 cat:'NDT',
 title:'The Importance of Non-Destructive Testing in Industrial Asset Integrity',
-img:'https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?q=80&w=900&auto=format&fit=crop',
+img:'assets/Images/seo/asset-hero.webp',
 excerpt:'Discover how Non-Destructive Testing (NDT) techniques such as UT, MT, PT and RT help identify defects without damaging critical industrial assets, improving safety and reducing operational risks.',
 date:'August 2026'
 },
@@ -358,7 +358,7 @@ date:'August 2026'
 {
 cat:'PWHT',
 title:'Why Post Weld Heat Treatment (PWHT) Is Essential for Pressure Equipment',
-img:'https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=900&auto=format&fit=crop',
+img:'assets/Images/seo/pwht-hero.webp',
 excerpt:'PWHT reduces residual stresses, improves weld toughness and extends the service life of pressure vessels, pipelines and structural components operating under demanding conditions.',
 date:'July 2026'
 },
@@ -366,7 +366,7 @@ date:'July 2026'
 {
 cat:'Inspection Standards',
 title:'Understanding ASME Section V for NDT Inspection',
-img:'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=900&auto=format&fit=crop',
+img:'assets/Images/seo/inspection-hero.webp',
 excerpt:'ASME Section V establishes internationally recognized requirements for performing ultrasonic, radiographic, magnetic particle and liquid penetrant testing in fabrication and maintenance.',
 date:'July 2026'
 },
@@ -374,7 +374,7 @@ date:'July 2026'
 {
 cat:'Ultrasonic Testing',
 title:'Ultrasonic Thickness Measurement for Corrosion Monitoring',
-img:'https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=900&auto=format&fit=crop',
+img:'assets/Images/seo/corrosion-hero.webp',
 excerpt:'Routine ultrasonic thickness surveys help identify corrosion damage before equipment reaches minimum allowable wall thickness, reducing unexpected shutdowns.',
 date:'June 2026'
 },
@@ -382,7 +382,7 @@ date:'June 2026'
 {
 cat:'Asset Integrity',
 title:'Risk-Based Inspection (RBI): Optimizing Maintenance Planning',
-img:'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=900&auto=format&fit=crop',
+img:'assets/Images/seo/risk-hero.webp',
 excerpt:'Risk-Based Inspection enables plant operators to prioritize inspection activities based on equipment risk, improving reliability while minimizing maintenance costs.',
 date:'June 2026'
 },
@@ -390,7 +390,7 @@ date:'June 2026'
 {
 cat:'Radiographic Testing',
 title:'Detecting Internal Weld Defects Using Radiographic Testing',
-img:'https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=900&auto=format&fit=crop',
+img:'assets/Images/seo/inspection-hero.webp',
 excerpt:'Radiographic Testing (RT) identifies internal weld discontinuities such as porosity, slag inclusions and lack of fusion without damaging the component.',
 date:'May 2026'
 },
@@ -398,7 +398,7 @@ date:'May 2026'
 {
 cat:'Magnetic Particle Testing',
 title:'Surface Crack Detection with Magnetic Particle Inspection',
-img:'https://images.unsplash.com/photo-1565043666747-69f6646db940?q=80&w=900&auto=format&fit=crop',
+img:'assets/Images/seo/quality-hero.webp',
 excerpt:'Magnetic Particle Testing (MT) is widely used to locate surface and near-surface cracks in ferromagnetic materials during fabrication and maintenance inspections.',
 date:'May 2026'
 },
@@ -406,7 +406,7 @@ date:'May 2026'
 {
 cat:'Company News',
 title:'IAIS UAE Expands Inspection & Engineering Services Across the GCC',
-img:'https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=900&auto=format&fit=crop',
+img:'assets/Images/seo/quality-hero.webp',
 excerpt:'IAIS UAE continues expanding its inspection, NDT, PWHT and asset integrity services to support Oil & Gas, Petrochemical, Power and Marine industries throughout the GCC region.',
 date:'April 2026'
 }

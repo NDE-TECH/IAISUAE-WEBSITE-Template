@@ -47,18 +47,18 @@
 <link
   rel="icon"
   type="image/png"
-  href="https://iaisindia.com/wp-content/uploads/2026/07/fav.png"
+  href="/assets/Images/fav.png"
 >
 
 <link
   rel="shortcut icon"
   type="image/png"
-  href="https://iaisindia.com/wp-content/uploads/2026/07/fav.png"
+  href="/assets/Images/fav.png"
 >
 
 <link
   rel="apple-touch-icon"
-  href="https://iaisindia.com/wp-content/uploads/2026/07/fav.png"
+  href="/assets/Images/fav.png"
 >
 
 <meta name="theme-color" content="#003B5C">
@@ -101,12 +101,12 @@
 
 <meta
   property="og:image"
-  content="https://iaisindia.com/wp-content/uploads/2026/07/cropped-new-logo-5.png"
+  content="https://iaisuae.com/assets/Images/stock/og/asset-integrity-og.jpg"
 >
 
 <meta
   property="og:image:alt"
-  content="IAIS UAE - Industrial Inspection and Asset Integrity Services"
+  content="Illustrative industrial machinery inspection for IAIS UAE"
 >
 
 
@@ -131,12 +131,12 @@
 
 <meta
   name="twitter:image"
-  content="https://iaisindia.com/wp-content/uploads/2026/07/cropped-new-logo-5.png"
+  content="https://iaisuae.com/assets/Images/stock/og/asset-integrity-og.jpg"
 >
 
 <meta
   name="twitter:image:alt"
-  content="IAIS UAE"
+  content="IAIS UAE – Ndt industrial inspection and engineering"
 >
 
 
@@ -188,7 +188,7 @@
     "@type": "Organization",
     "name": "IAIS UAE",
     "url": "https://iaisuae.com/",
-    "logo": "https://iaisindia.com/wp-content/uploads/2026/07/cropped-new-logo-5.png",
+    "logo": "https://iaisuae.com/assets/Images/IAIS_UAE_Final_Logo-scaled.png",
     "email": "i@iaisindia.com",
     "telephone": "+919384127579",
     "address": {
@@ -295,12 +295,15 @@ header .btn-primary {
 </style>
 <script src="/assets/js/clarity.js" defer></script>
 
+  <!-- Social preview metadata using local IAIS image assets -->
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
 </head>
 <body>
 
 <div id="site-header"></div>
 
-<section class="page-hero" style="background-image:url('https://images.unsplash.com/photo-1581093458791-9d42e3c9d5a2?q=80&w=1600&auto=format&fit=crop');">
+<section class="page-hero" style="background-image:url('/assets/Images/stock/asset-integrity.jpg');">
   <div class="container">
     <div class="breadcrumb"><a href="index.html">Home</a> / About</div>
     <h1>Advancing Asset Integrity Through Engineering Excellence Since 2005</h1>
@@ -327,7 +330,7 @@ header .btn-primary {
 
     <div class="why-wrap">
       <div class="why-visual reveal">
-        <img src="https://iaisindia.com/wp-content/uploads/2026/08/IAIS-UAE.png" alt="IAIS UAE engineering team on site">
+        <img src="/assets/Images/stock/technical-manpower.jpg" alt="IAIS UAE engineering team on site" width="1600" height="1000" decoding="async">
         <div class="why-badge-card">
           <svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
           <div><b>FIELD-READY EXPERTISE</b><span>Advanced Inspection • UAE & GCC</span></div>
@@ -433,7 +436,7 @@ document.getElementById('timelineWrap').innerHTML = TIMELINE.map(t => `
 
 document.getElementById('teamGrid').innerHTML = TEAM.map(m => `
   <div class="team-card">
-    <div class="team-photo"><img src="${m.img}" alt="${m.name}" loading="lazy"></div>
+    <div class="team-photo"><img src="${m.img}" alt="${m.name}" loading="lazy" decoding="async"></div>
     <div class="tc-body"><h4>${m.name}</h4><span>${m.role}</span></div>
   </div>`).join('');
 

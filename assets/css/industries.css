@@ -3735,3 +3735,36 @@ button{color:inherit}
 .services-hero.industries-hero .hero-stats span{
   color:rgba(255,255,255,.7);
 }
+
+/* IAIS UAE 2026-11: Show complete technical illustrations instead of cropping labels.
+   Applies only to unique subpage visuals; photographic category cards are unchanged. */
+.detail-media img[src*="/unique-subpages/"] {
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  max-height: none !important;
+  object-fit: contain !important;
+  object-position: center center !important;
+}
+.detail-media:has(img[src*="/unique-subpages/"]) {
+  background: #002c40;
+}
+/* The user-supplied offshore photograph should also remain uncropped. */
+.detail-media img[src*="/original-web/"] {
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  max-height: none !important;
+  object-fit: contain !important;
+}
+
+
+/* IAIS 2026-11 full-detail image display fix */
+.application-media img[src*="/unique-subpages/"] {
+  display:block !important;
+  width:100% !important;
+  height:auto !important;
+  max-height:none !important;
+  object-fit:contain !important;
+  object-position:center !important;
+}

@@ -1701,3 +1701,12 @@ header.scrolled .brand-logo-img{
 
   stroke-width:1.8;
 }
+#iais-assist .iac-bottom {
+    flex: 0 0 auto !important;
+    min-height: 0 !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 10px 12px 12px !important;
+    border-top: 1px solid #e8eef1;
+    background: #fff;
+}

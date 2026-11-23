@@ -55,7 +55,7 @@ const IAIS_SERVICES = [
     "title": "Conventional Non-Destructive Testing",
     "short": "Conventional non-destructive testing for welds, materials and in-service assets using suitable surface and volumetric inspection methods.",
     "desc": "Conventional non-destructive testing for welds, materials and in-service assets using suitable surface and volumetric inspection methods. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "assets/Images/modern-industrial-inspection-lab.png",
+    "img": "/assets/Images/stock/asset-integrity.jpg",
     "tags": [
       "NDT",
       "INSPECTION"
@@ -87,7 +87,7 @@ const IAIS_SERVICES = [
     "title": "Eddy Current Testing",
     "short": "Electromagnetic inspection for detecting surface and near-surface discontinuities and assessing conductive components without damaging the item.",
     "desc": "Electromagnetic inspection for detecting surface and near-surface discontinuities and assessing conductive components without damaging the item. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "assets/Images/modern-industrial-inspection-lab.png",
+    "img": "/assets/Images/unique-subpages/services--eddy-current-testing.webp",
     "tags": [
       "ECT"
     ],
@@ -118,7 +118,7 @@ const IAIS_SERVICES = [
     "title": "Ferrite Testing",
     "short": "Ferrite-content measurement for stainless, duplex and welded materials where ferrite level is part of fabrication or quality requirements.",
     "desc": "Ferrite-content measurement for stainless, duplex and welded materials where ferrite level is part of fabrication or quality requirements. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "https://iaisindia.com/wp-content/uploads/2026/08/Metallurgy-services-scaled-1.jpeg",
+    "img": "/assets/Images/stock/ndt-eddy-current.jpg",
     "tags": [
       "FERRITE"
     ],
@@ -149,7 +149,7 @@ const IAIS_SERVICES = [
     "title": "Hardness Testing",
     "short": "Material hardness verification for welds, heat-affected zones and components before or after fabrication, heat treatment or service.",
     "desc": "Material hardness verification for welds, heat-affected zones and components before or after fabrication, heat treatment or service. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "https://iaisindia.com/wp-content/uploads/2026/08/Metallurgy-services-scaled-1.jpeg",
+    "img": "/assets/Images/stock/materials-testing.jpg",
     "tags": [
       "HARDNESS"
     ],
@@ -180,7 +180,7 @@ const IAIS_SERVICES = [
     "title": "Heat Treatment Services (Local & Stress Relieving)",
     "short": "Controlled thermal treatment for welded or fabricated components using monitored heating, soaking and cooling cycles with traceable temperature records.",
     "desc": "Controlled thermal treatment for welded or fabricated components using monitored heating, soaking and cooling cycles with traceable temperature records. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "https://iaisindia.com/wp-content/uploads/2022/09/Our-team-performing-PWHT-of-Large-Impeller-at-Howden-India..jpg",
+    "img": "/assets/Images/stock/thermal-processing.jpg",
     "tags": [
       "THERMAL"
     ],
@@ -211,7 +211,7 @@ const IAIS_SERVICES = [
     "title": "Holiday Inspection",
     "short": "Coating holiday inspection for locating pinholes, voids and discontinuities that can reduce the protection provided by an applied coating.",
     "desc": "Coating holiday inspection for locating pinholes, voids and discontinuities that can reduce the protection provided by an applied coating. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "assets/Images/modern-industrial-inspection-lab.png",
+    "img": "/assets/Images/stock/asset-integrity.jpg",
     "tags": [
       "NDT",
       "INSPECTION"
@@ -243,7 +243,7 @@ const IAIS_SERVICES = [
     "title": "Leak Testing (LT)",
     "short": "Leak-testing support for verifying containment integrity of joints, systems, vessels and fabricated assemblies using a method suited to the required sensitivity.",
     "desc": "Leak-testing support for verifying containment integrity of joints, systems, vessels and fabricated assemblies using a method suited to the required sensitivity. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "assets/Images/modern-industrial-inspection-lab.png",
+    "img": "/assets/Images/stock/asset-integrity.jpg",
     "tags": [
       "NDT",
       "INSPECTION"
@@ -275,7 +275,7 @@ const IAIS_SERVICES = [
     "title": "Liquid Penetrant Testing",
     "short": "Surface examination for revealing fine surface-breaking discontinuities in suitable non-porous metallic and non-metallic materials.",
     "desc": "Surface examination for revealing fine surface-breaking discontinuities in suitable non-porous metallic and non-metallic materials. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "assets/Images/modern-industrial-inspection-lab.png",
+    "img": "/assets/Images/unique-subpages/services--liquid-penetrant-testing.webp",
     "tags": [
       "PT"
     ],
@@ -306,7 +306,7 @@ const IAIS_SERVICES = [
     "title": "Magnetic Particle Testing",
     "short": "Surface and near-surface crack detection for ferromagnetic welds, forgings, castings and structural components.",
     "desc": "Surface and near-surface crack detection for ferromagnetic welds, forgings, castings and structural components. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "assets/Images/modern-industrial-inspection-lab.png",
+    "img": "/assets/Images/unique-subpages/services--magnetic-particle-testing.webp",
     "tags": [
       "MT"
     ],
@@ -337,7 +337,7 @@ const IAIS_SERVICES = [
     "title": "Positive Material Identification (PMI)",
     "short": "Positive Material Identification for verifying alloy chemistry and reducing material mix-up risk during fabrication, maintenance and commissioning.",
     "desc": "Positive Material Identification for verifying alloy chemistry and reducing material mix-up risk during fabrication, maintenance and commissioning. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "https://iaisindia.com/wp-content/uploads/2026/08/Metallurgy-services-scaled-1.jpeg",
+    "img": "/assets/Images/unique-subpages/services--positive-material-identification.webp",
     "tags": [
       "PMI"
     ],
@@ -368,7 +368,7 @@ const IAIS_SERVICES = [
     "title": "Radiography Testing",
     "short": "Volumetric radiographic examination of welds and components where internal discontinuities must be evaluated through image-based inspection.",
     "desc": "Volumetric radiographic examination of welds and components where internal discontinuities must be evaluated through image-based inspection. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "assets/Images/modern-industrial-inspection-lab.png",
+    "img": "/assets/Images/stock/ndt-radiography-equipment.jpg",
     "tags": [
       "RT"
     ],
@@ -399,7 +399,7 @@ const IAIS_SERVICES = [
     "title": "Ultrasonic Thickness Gauging",
     "short": "Ultrasonic thickness measurement for monitoring remaining wall thickness, corrosion and erosion without cutting or damaging the inspected component.",
     "desc": "Ultrasonic thickness measurement for monitoring remaining wall thickness, corrosion and erosion without cutting or damaging the inspected component. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "assets/Images/modern-industrial-inspection-lab.png",
+    "img": "/assets/Images/stock/ndt-paut-ultrasonic.jpg",
     "tags": [
       "UT"
     ],
@@ -430,7 +430,7 @@ const IAIS_SERVICES = [
     "title": "Ultrasonic Weld Scan",
     "short": "Ultrasonic weld examination for locating and evaluating internal reflectors in welded joints using suitable straight-beam and angle-beam techniques.",
     "desc": "Ultrasonic weld examination for locating and evaluating internal reflectors in welded joints using suitable straight-beam and angle-beam techniques. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "assets/Images/modern-industrial-inspection-lab.png",
+    "img": "/assets/Images/stock/asset-integrity.jpg",
     "tags": [
       "UT"
     ],
@@ -461,7 +461,7 @@ const IAIS_SERVICES = [
     "title": "Vacuum Box Testing",
     "short": "Localized leak detection for selected weld seams and plate joints using a controlled vacuum box and indicating solution.",
     "desc": "Localized leak detection for selected weld seams and plate joints using a controlled vacuum box and indicating solution. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "assets/Images/modern-industrial-inspection-lab.png",
+    "img": "/assets/Images/stock/asset-integrity.jpg",
     "tags": [
       "NDT",
       "INSPECTION"
@@ -493,7 +493,7 @@ const IAIS_SERVICES = [
     "title": "Visual Testing (VT)",
     "short": "Direct or remote visual examination for identifying visible weld conditions, corrosion, deformation, damage and surface anomalies.",
     "desc": "Direct or remote visual examination for identifying visible weld conditions, corrosion, deformation, damage and surface anomalies. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "assets/Images/modern-industrial-inspection-lab.png",
+    "img": "/assets/Images/unique-subpages/services--visual-testing.webp",
     "tags": [
       "VT"
     ],
@@ -524,7 +524,7 @@ const IAIS_SERVICES = [
     "title": "Electrical Pre-Heat and PWHT of Piping",
     "short": "Controlled thermal treatment for welded or fabricated components using monitored heating, soaking and cooling cycles with traceable temperature records.",
     "desc": "Controlled thermal treatment for welded or fabricated components using monitored heating, soaking and cooling cycles with traceable temperature records. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "https://iaisindia.com/wp-content/uploads/2022/09/Our-team-performing-PWHT-of-Large-Impeller-at-Howden-India..jpg",
+    "img": "/assets/Images/stock/thermal-processing.jpg",
     "tags": [
       "PWHT",
       "THERMAL"
@@ -556,7 +556,7 @@ const IAIS_SERVICES = [
     "title": "Electrical Pre-heat and PWHT of Pressure Vessels",
     "short": "Controlled thermal treatment for welded or fabricated components using monitored heating, soaking and cooling cycles with traceable temperature records.",
     "desc": "Controlled thermal treatment for welded or fabricated components using monitored heating, soaking and cooling cycles with traceable temperature records. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "https://iaisindia.com/wp-content/uploads/2022/09/Our-team-performing-PWHT-of-Large-Impeller-at-Howden-India..jpg",
+    "img": "/assets/Images/stock/thermal-processing.jpg",
     "tags": [
       "PWHT",
       "THERMAL"
@@ -588,7 +588,7 @@ const IAIS_SERVICES = [
     "title": "Electrical heating of structural steel for expansion",
     "short": "Electrical heating of structural steel for expansion support for industrial projects in the UAE and GCC, delivered as a defined field or engineering scope with traceable inspection documentation.",
     "desc": "Electrical heating of structural steel for expansion support for industrial projects in the UAE and GCC, delivered as a defined field or engineering scope with traceable inspection documentation. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "https://iaisindia.com/wp-content/uploads/2022/09/Our-team-performing-PWHT-of-Large-Impeller-at-Howden-India..jpg",
+    "img": "/assets/Images/stock/industrial-structure.jpg",
     "tags": [
       "THERMAL"
     ],
@@ -619,7 +619,7 @@ const IAIS_SERVICES = [
     "title": "Gas and oil Combustion heating PWHT for Pressure Vessels",
     "short": "Controlled thermal treatment for welded or fabricated components using monitored heating, soaking and cooling cycles with traceable temperature records.",
     "desc": "Controlled thermal treatment for welded or fabricated components using monitored heating, soaking and cooling cycles with traceable temperature records. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "https://iaisindia.com/wp-content/uploads/2022/09/Our-team-performing-PWHT-of-Large-Impeller-at-Howden-India..jpg",
+    "img": "/assets/Images/stock/thermal-processing.jpg",
     "tags": [
       "PWHT",
       "THERMAL"
@@ -651,7 +651,7 @@ const IAIS_SERVICES = [
     "title": "Gas and oil Combustion heating of welded fabrications in Portable Furnaces",
     "short": "Controlled thermal treatment for welded or fabricated components using monitored heating, soaking and cooling cycles with traceable temperature records.",
     "desc": "Controlled thermal treatment for welded or fabricated components using monitored heating, soaking and cooling cycles with traceable temperature records. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "https://iaisindia.com/wp-content/uploads/2022/09/Our-team-performing-PWHT-of-Large-Impeller-at-Howden-India..jpg",
+    "img": "/assets/Images/stock/power-generation.jpg",
     "tags": [
       "THERMAL"
     ],
@@ -682,7 +682,7 @@ const IAIS_SERVICES = [
     "title": "Gas and oil Combustion heating of welded fabrications in Permanent Furnaces",
     "short": "Controlled thermal treatment for welded or fabricated components using monitored heating, soaking and cooling cycles with traceable temperature records.",
     "desc": "Controlled thermal treatment for welded or fabricated components using monitored heating, soaking and cooling cycles with traceable temperature records. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "https://iaisindia.com/wp-content/uploads/2022/09/Our-team-performing-PWHT-of-Large-Impeller-at-Howden-India..jpg",
+    "img": "/assets/Images/stock/power-generation.jpg",
     "tags": [
       "THERMAL"
     ],
@@ -713,7 +713,7 @@ const IAIS_SERVICES = [
     "title": "Steel heat treatment of specialty welded components in a Portable Furnace",
     "short": "Controlled thermal treatment for welded or fabricated components using monitored heating, soaking and cooling cycles with traceable temperature records.",
     "desc": "Controlled thermal treatment for welded or fabricated components using monitored heating, soaking and cooling cycles with traceable temperature records. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "https://iaisindia.com/wp-content/uploads/2022/09/Our-team-performing-PWHT-of-Large-Impeller-at-Howden-India..jpg",
+    "img": "/assets/Images/stock/thermal-processing.jpg",
     "tags": [
       "THERMAL"
     ],
@@ -744,7 +744,7 @@ const IAIS_SERVICES = [
     "title": "Shipping Class Approved Ship Hull Inspection Services",
     "short": "Marine inspection support for hulls, tanks, structures and submerged components with condition data suitable for maintenance and survey planning.",
     "desc": "Marine inspection support for hulls, tanks, structures and submerged components with condition data suitable for maintenance and survey planning. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "https://iaisindia.com/wp-content/uploads/2022/06/Marine-NDT-Inspection-and-UTM-Survey-Company-11.jpeg",
+    "img": "/assets/Images/stock/asset-integrity.jpg",
     "tags": [
       "CLASS"
     ],
@@ -775,7 +775,7 @@ const IAIS_SERVICES = [
     "title": "Shipping Class Approved Underwater Thickness Gauge Inspection Services",
     "short": "Ultrasonic thickness measurement for monitoring remaining wall thickness, corrosion and erosion without cutting or damaging the inspected component.",
     "desc": "Ultrasonic thickness measurement for monitoring remaining wall thickness, corrosion and erosion without cutting or damaging the inspected component. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "https://iaisindia.com/wp-content/uploads/2022/06/Marine-NDT-Inspection-and-UTM-Survey-Company-11.jpeg",
+    "img": "/assets/Images/stock/marine-drydock.jpg",
     "tags": [
       "UNDERWATER",
       "CLASS"
@@ -807,7 +807,7 @@ const IAIS_SERVICES = [
     "title": "Shipping Class Approved Ultrasonic Inspection Services",
     "short": "Marine inspection support for hulls, tanks, structures and submerged components with condition data suitable for maintenance and survey planning.",
     "desc": "Marine inspection support for hulls, tanks, structures and submerged components with condition data suitable for maintenance and survey planning. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "https://iaisindia.com/wp-content/uploads/2022/06/Marine-NDT-Inspection-and-UTM-Survey-Company-11.jpeg",
+    "img": "/assets/Images/stock/asset-integrity.jpg",
     "tags": [
       "UT",
       "CLASS"
@@ -839,7 +839,7 @@ const IAIS_SERVICES = [
     "title": "Shipping Class Approved Magnetic Particle Inspection Services",
     "short": "Surface and near-surface crack detection for ferromagnetic welds, forgings, castings and structural components.",
     "desc": "Surface and near-surface crack detection for ferromagnetic welds, forgings, castings and structural components. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "https://iaisindia.com/wp-content/uploads/2022/06/Marine-NDT-Inspection-and-UTM-Survey-Company-11.jpeg",
+    "img": "/assets/Images/stock/ndt-magnetic-particle.jpg",
     "tags": [
       "MT",
       "CLASS"
@@ -871,7 +871,7 @@ const IAIS_SERVICES = [
     "title": "Shipping Class Approved Liquid Penetrant Inspection Services",
     "short": "Surface examination for revealing fine surface-breaking discontinuities in suitable non-porous metallic and non-metallic materials.",
     "desc": "Surface examination for revealing fine surface-breaking discontinuities in suitable non-porous metallic and non-metallic materials. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "https://iaisindia.com/wp-content/uploads/2022/06/Marine-NDT-Inspection-and-UTM-Survey-Company-11.jpeg",
+    "img": "/assets/Images/stock/ndt-liquid-penetrant.jpg",
     "tags": [
       "PT",
       "CLASS"
@@ -903,7 +903,7 @@ const IAIS_SERVICES = [
     "title": "Shipping Class Approved Radiography Testing Inspection Services",
     "short": "Volumetric radiographic examination of welds and components where internal discontinuities must be evaluated through image-based inspection.",
     "desc": "Volumetric radiographic examination of welds and components where internal discontinuities must be evaluated through image-based inspection. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "https://iaisindia.com/wp-content/uploads/2022/06/Marine-NDT-Inspection-and-UTM-Survey-Company-11.jpeg",
+    "img": "/assets/Images/stock/ndt-radiography-equipment.jpg",
     "tags": [
       "RT",
       "CLASS"
@@ -935,7 +935,7 @@ const IAIS_SERVICES = [
     "title": "Shipping Class Approved Time Of Flight Diffraction (TOFD) Inspection Services",
     "short": "Marine inspection support for hulls, tanks, structures and submerged components with condition data suitable for maintenance and survey planning.",
     "desc": "Marine inspection support for hulls, tanks, structures and submerged components with condition data suitable for maintenance and survey planning. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "https://iaisindia.com/wp-content/uploads/2022/06/Marine-NDT-Inspection-and-UTM-Survey-Company-11.jpeg",
+    "img": "/assets/Images/stock/ndt-paut-ultrasonic.jpg",
     "tags": [
       "TOFD",
       "CLASS"
@@ -967,7 +967,7 @@ const IAIS_SERVICES = [
     "title": "Shipping Class Approved Phased Array Ultrasonic Testing (PAUT) Inspection Services",
     "short": "Marine inspection support for hulls, tanks, structures and submerged components with condition data suitable for maintenance and survey planning.",
     "desc": "Marine inspection support for hulls, tanks, structures and submerged components with condition data suitable for maintenance and survey planning. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "https://iaisindia.com/wp-content/uploads/2022/06/Marine-NDT-Inspection-and-UTM-Survey-Company-11.jpeg",
+    "img": "/assets/Images/stock/ndt-paut-ultrasonic.jpg",
     "tags": [
       "PAUT",
       "UT",
@@ -1000,7 +1000,7 @@ const IAIS_SERVICES = [
     "title": "IBR Approved Ultrasonic Inspection Services",
     "short": "Inspection support for boiler, steam and pressure-part work using controlled NDT or heat-treatment practices for project and statutory documentation.",
     "desc": "Inspection support for boiler, steam and pressure-part work using controlled NDT or heat-treatment practices for project and statutory documentation. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?q=80&w=1600&auto=format&fit=crop",
+    "img": "/assets/Images/stock/asset-integrity.jpg",
     "tags": [
       "UT",
       "IBR"
@@ -1032,7 +1032,7 @@ const IAIS_SERVICES = [
     "title": "IBR Approved Magnetic Particle Inspection Services",
     "short": "Surface and near-surface crack detection for ferromagnetic welds, forgings, castings and structural components.",
     "desc": "Surface and near-surface crack detection for ferromagnetic welds, forgings, castings and structural components. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?q=80&w=1600&auto=format&fit=crop",
+    "img": "/assets/Images/stock/ndt-magnetic-particle.jpg",
     "tags": [
       "MT",
       "IBR"
@@ -1064,7 +1064,7 @@ const IAIS_SERVICES = [
     "title": "IBR Approved Liquid Penetrant Inspection Services",
     "short": "Surface examination for revealing fine surface-breaking discontinuities in suitable non-porous metallic and non-metallic materials.",
     "desc": "Surface examination for revealing fine surface-breaking discontinuities in suitable non-porous metallic and non-metallic materials. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?q=80&w=1600&auto=format&fit=crop",
+    "img": "/assets/Images/stock/ndt-liquid-penetrant.jpg",
     "tags": [
       "PT",
       "IBR"
@@ -1096,7 +1096,7 @@ const IAIS_SERVICES = [
     "title": "IBR Approved Post Weld Heat Treatment Services",
     "short": "Controlled thermal treatment for welded or fabricated components using monitored heating, soaking and cooling cycles with traceable temperature records.",
     "desc": "Controlled thermal treatment for welded or fabricated components using monitored heating, soaking and cooling cycles with traceable temperature records. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "https://iaisindia.com/wp-content/uploads/2022/09/Our-team-performing-PWHT-of-Large-Impeller-at-Howden-India..jpg",
+    "img": "/assets/Images/stock/thermal-processing.jpg",
     "tags": [
       "IBR",
       "THERMAL"
@@ -1128,7 +1128,7 @@ const IAIS_SERVICES = [
     "title": "Advanced NDT",
     "short": "Advanced NDT for complex welds and critical assets using encoded and higher-resolution inspection methods where conventional coverage needs to be extended.",
     "desc": "Advanced NDT for complex welds and critical assets using encoded and higher-resolution inspection methods where conventional coverage needs to be extended. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "assets/Images/modern-industrial-inspection-lab.png",
+    "img": "/assets/Images/stock/asset-integrity.jpg",
     "tags": [
       "INSPECTION",
       "IAIS UAE"
@@ -1160,7 +1160,7 @@ const IAIS_SERVICES = [
     "title": "Aerospace Inspection",
     "short": "Aerospace Inspection support for industrial projects in the UAE and GCC, delivered as a defined field or engineering scope with traceable inspection documentation.",
     "desc": "Aerospace Inspection support for industrial projects in the UAE and GCC, delivered as a defined field or engineering scope with traceable inspection documentation. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?q=80&w=1600&auto=format&fit=crop",
+    "img": "/assets/Images/stock/asset-integrity.jpg",
     "tags": [
       "INSPECTION",
       "IAIS UAE"
@@ -1192,7 +1192,7 @@ const IAIS_SERVICES = [
     "title": "API Inspection",
     "short": "API Inspection support for industrial projects in the UAE and GCC, delivered as a defined field or engineering scope with traceable inspection documentation.",
     "desc": "API Inspection support for industrial projects in the UAE and GCC, delivered as a defined field or engineering scope with traceable inspection documentation. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "assets/Images/modern-industrial-inspection-lab.png",
+    "img": "/assets/Images/stock/asset-integrity.jpg",
     "tags": [
       "API"
     ],
@@ -1223,7 +1223,7 @@ const IAIS_SERVICES = [
     "title": "Boiler inspection",
     "short": "Inspection support for boiler, steam and pressure-part work using controlled NDT or heat-treatment practices for project and statutory documentation.",
     "desc": "Inspection support for boiler, steam and pressure-part work using controlled NDT or heat-treatment practices for project and statutory documentation. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?q=80&w=1600&auto=format&fit=crop",
+    "img": "/assets/Images/stock/power-generation.jpg",
     "tags": [
       "INSPECTION",
       "IAIS UAE"
@@ -1255,7 +1255,7 @@ const IAIS_SERVICES = [
     "title": "Calibration services",
     "short": "Inspection support for boiler, steam and pressure-part work using controlled NDT or heat-treatment practices for project and statutory documentation.",
     "desc": "Inspection support for boiler, steam and pressure-part work using controlled NDT or heat-treatment practices for project and statutory documentation. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "https://iaisindia.com/wp-content/uploads/2026/08/Metallurgy-services-scaled-1.jpeg",
+    "img": "/assets/Images/stock/asset-integrity.jpg",
     "tags": [
       "IBR"
     ],
@@ -1286,7 +1286,7 @@ const IAIS_SERVICES = [
     "title": "Civil Inspection and Maintenance",
     "short": "Civil Inspection and Maintenance support for industrial projects in the UAE and GCC, delivered as a defined field or engineering scope with traceable inspection documentation.",
     "desc": "Civil Inspection and Maintenance support for industrial projects in the UAE and GCC, delivered as a defined field or engineering scope with traceable inspection documentation. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=1600&auto=format&fit=crop",
+    "img": "/assets/Images/stock/civil-construction.jpg",
     "tags": [
       "INSPECTION",
       "IAIS UAE"
@@ -1318,7 +1318,7 @@ const IAIS_SERVICES = [
     "title": "Condition Monitoring",
     "short": "Condition-monitoring support for tracking equipment health, degradation trends and maintenance priorities using repeatable inspection and measurement data.",
     "desc": "Condition-monitoring support for tracking equipment health, degradation trends and maintenance priorities using repeatable inspection and measurement data. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "assets/Images/modern-industrial-inspection-lab.png",
+    "img": "/assets/Images/stock/risk-inspection.jpg",
     "tags": [
       "INSPECTION",
       "IAIS UAE"
@@ -1350,7 +1350,7 @@ const IAIS_SERVICES = [
     "title": "Conventional NDT",
     "short": "Conventional non-destructive testing for welds, materials and in-service assets using suitable surface and volumetric inspection methods.",
     "desc": "Conventional non-destructive testing for welds, materials and in-service assets using suitable surface and volumetric inspection methods. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "assets/Images/modern-industrial-inspection-lab.png",
+    "img": "/assets/Images/stock/asset-integrity.jpg",
     "tags": [
       "INSPECTION",
       "IAIS UAE"
@@ -1382,7 +1382,7 @@ const IAIS_SERVICES = [
     "title": "Heat Treatment Services",
     "short": "Controlled thermal treatment for welded or fabricated components using monitored heating, soaking and cooling cycles with traceable temperature records.",
     "desc": "Controlled thermal treatment for welded or fabricated components using monitored heating, soaking and cooling cycles with traceable temperature records. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "https://iaisindia.com/wp-content/uploads/2022/09/Our-team-performing-PWHT-of-Large-Impeller-at-Howden-India..jpg",
+    "img": "/assets/Images/stock/thermal-processing.jpg",
     "tags": [
       "THERMAL"
     ],
@@ -1413,7 +1413,7 @@ const IAIS_SERVICES = [
     "title": "In-Services Inspections",
     "short": "In-Services Inspections support for industrial projects in the UAE and GCC, delivered as a defined field or engineering scope with traceable inspection documentation.",
     "desc": "In-Services Inspections support for industrial projects in the UAE and GCC, delivered as a defined field or engineering scope with traceable inspection documentation. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "assets/Images/modern-industrial-inspection-lab.png",
+    "img": "/assets/Images/stock/asset-integrity.jpg",
     "tags": [
       "INSPECTION",
       "IAIS UAE"
@@ -1445,7 +1445,7 @@ const IAIS_SERVICES = [
     "title": "Indoor Drone Inspections & Surveys",
     "short": "Remote visual inspection using UAV technology for elevated, enclosed or difficult-access industrial assets where high-resolution imagery supports condition assessment.",
     "desc": "Remote visual inspection using UAV technology for elevated, enclosed or difficult-access industrial assets where high-resolution imagery supports condition assessment. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "https://images.unsplash.com/photo-1508444845599-5c89863b1c44?q=80&w=1600&auto=format&fit=crop",
+    "img": "/assets/Images/stock/drone-survey.jpg",
     "tags": [
       "UAV"
     ],
@@ -1476,7 +1476,7 @@ const IAIS_SERVICES = [
     "title": "ISO NDT SERVICES",
     "short": "Conventional non-destructive testing for welds, materials and in-service assets using suitable surface and volumetric inspection methods.",
     "desc": "Conventional non-destructive testing for welds, materials and in-service assets using suitable surface and volumetric inspection methods. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "assets/Images/modern-industrial-inspection-lab.png",
+    "img": "/assets/Images/stock/asset-integrity.jpg",
     "tags": [
       "INSPECTION",
       "IAIS UAE"
@@ -1508,7 +1508,7 @@ const IAIS_SERVICES = [
     "title": "Lifting Gear Inspection",
     "short": "Lifting Gear Inspection support for industrial projects in the UAE and GCC, delivered as a defined field or engineering scope with traceable inspection documentation.",
     "desc": "Lifting Gear Inspection support for industrial projects in the UAE and GCC, delivered as a defined field or engineering scope with traceable inspection documentation. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "assets/Images/modern-industrial-inspection-lab.png",
+    "img": "/assets/Images/stock/asset-integrity.jpg",
     "tags": [
       "INSPECTION",
       "IAIS UAE"
@@ -1540,7 +1540,7 @@ const IAIS_SERVICES = [
     "title": "Marine & Offshore Inspections",
     "short": "Marine inspection support for hulls, tanks, structures and submerged components with condition data suitable for maintenance and survey planning.",
     "desc": "Marine inspection support for hulls, tanks, structures and submerged components with condition data suitable for maintenance and survey planning. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "https://iaisindia.com/wp-content/uploads/2022/06/Marine-NDT-Inspection-and-UTM-Survey-Company-11.jpeg",
+    "img": "/assets/Images/stock/offshore-inspection.jpg",
     "tags": [
       "INSPECTION",
       "IAIS UAE"
@@ -1572,7 +1572,7 @@ const IAIS_SERVICES = [
     "title": "Metalurgical Services",
     "short": "Metalurgical Services support for industrial projects in the UAE and GCC, delivered as a defined field or engineering scope with traceable inspection documentation.",
     "desc": "Metalurgical Services support for industrial projects in the UAE and GCC, delivered as a defined field or engineering scope with traceable inspection documentation. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "assets/Images/modern-industrial-inspection-lab.png",
+    "img": "/assets/Images/stock/asset-integrity.jpg",
     "tags": [
       "INSPECTION",
       "IAIS UAE"
@@ -1604,7 +1604,7 @@ const IAIS_SERVICES = [
     "title": "NDT Equipment Rental-Overseas",
     "short": "Conventional non-destructive testing for welds, materials and in-service assets using suitable surface and volumetric inspection methods.",
     "desc": "Conventional non-destructive testing for welds, materials and in-service assets using suitable surface and volumetric inspection methods. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "assets/Images/modern-industrial-inspection-lab.png",
+    "img": "/assets/Images/stock/asset-integrity.jpg",
     "tags": [
       "INSPECTION",
       "IAIS UAE"
@@ -1636,7 +1636,7 @@ const IAIS_SERVICES = [
     "title": "Oil and Gas Inspection and Maintenance",
     "short": "Oil and Gas Inspection and Maintenance support for industrial projects in the UAE and GCC, delivered as a defined field or engineering scope with traceable inspection documentation.",
     "desc": "Oil and Gas Inspection and Maintenance support for industrial projects in the UAE and GCC, delivered as a defined field or engineering scope with traceable inspection documentation. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "assets/Images/modern-industrial-inspection-lab.png",
+    "img": "/assets/Images/stock/asset-integrity.jpg",
     "tags": [
       "INSPECTION",
       "IAIS UAE"
@@ -1668,7 +1668,7 @@ const IAIS_SERVICES = [
     "title": "Outdoor Drone Inspections & Surveys",
     "short": "Remote visual inspection using UAV technology for elevated, enclosed or difficult-access industrial assets where high-resolution imagery supports condition assessment.",
     "desc": "Remote visual inspection using UAV technology for elevated, enclosed or difficult-access industrial assets where high-resolution imagery supports condition assessment. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "https://images.unsplash.com/photo-1508444845599-5c89863b1c44?q=80&w=1600&auto=format&fit=crop",
+    "img": "/assets/Images/stock/drone-survey.jpg",
     "tags": [
       "UAV"
     ],
@@ -1699,7 +1699,7 @@ const IAIS_SERVICES = [
     "title": "Pipeline Integrity Inspection Services",
     "short": "Pipeline integrity inspection support for corrosion, wall loss, weld condition and maintenance planning across operating and project assets.",
     "desc": "Pipeline integrity inspection support for corrosion, wall loss, weld condition and maintenance planning across operating and project assets. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "assets/Images/modern-industrial-inspection-lab.png",
+    "img": "/assets/Images/stock/industrial-pipelines.jpg",
     "tags": [
       "INSPECTION",
       "IAIS UAE"
@@ -1731,7 +1731,7 @@ const IAIS_SERVICES = [
     "title": "Proficiency Assessment",
     "short": "Proficiency Assessment support for industrial projects in the UAE and GCC, delivered as a defined field or engineering scope with traceable inspection documentation.",
     "desc": "Proficiency Assessment support for industrial projects in the UAE and GCC, delivered as a defined field or engineering scope with traceable inspection documentation. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "https://iaisindia.com/wp-content/uploads/2026/08/Metallurgy-services-scaled-1.jpeg",
+    "img": "/assets/Images/stock/engineering-team.jpg",
     "tags": [
       "INSPECTION",
       "IAIS UAE"
@@ -1763,7 +1763,7 @@ const IAIS_SERVICES = [
     "title": "Rig Inspections",
     "short": "Rig Inspections support for industrial projects in the UAE and GCC, delivered as a defined field or engineering scope with traceable inspection documentation.",
     "desc": "Rig Inspections support for industrial projects in the UAE and GCC, delivered as a defined field or engineering scope with traceable inspection documentation. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "https://iaisindia.com/wp-content/uploads/2026/08/Holstein_at_Dusk-1-scaled.jpg",
+    "img": "/assets/Images/stock/asset-integrity.jpg",
     "tags": [
       "INSPECTION",
       "IAIS UAE"
@@ -1795,7 +1795,7 @@ const IAIS_SERVICES = [
     "title": "Rope Access inspection and maintenance",
     "short": "Rope-access inspection and maintenance support for elevated and difficult-to-reach industrial structures while reducing dependence on conventional scaffolding.",
     "desc": "Rope-access inspection and maintenance support for elevated and difficult-to-reach industrial structures while reducing dependence on conventional scaffolding. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "https://iaisindia.com/wp-content/uploads/2023/03/ONE-OF-OUR-IRATA-APPROVED-ROPE-CREW-PERFORMING-NDT-INSPECTION-@-NIPPON-STEEL-HAZIRA-SURAT-INDIA-IN-GAS-HOLDER..jpeg",
+    "img": "/assets/Images/stock/rope-access.jpg",
     "tags": [
       "ROPE ACCESS"
     ],
@@ -1826,7 +1826,7 @@ const IAIS_SERVICES = [
     "title": "Ship Hull Survey",
     "short": "Marine inspection support for hulls, tanks, structures and submerged components with condition data suitable for maintenance and survey planning.",
     "desc": "Marine inspection support for hulls, tanks, structures and submerged components with condition data suitable for maintenance and survey planning. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "https://iaisindia.com/wp-content/uploads/2022/06/Marine-NDT-Inspection-and-UTM-Survey-Company-11.jpeg",
+    "img": "/assets/Images/stock/asset-integrity.jpg",
     "tags": [
       "INSPECTION",
       "IAIS UAE"
@@ -1858,7 +1858,7 @@ const IAIS_SERVICES = [
     "title": "Ship Tank Calibration",
     "short": "Marine inspection support for hulls, tanks, structures and submerged components with condition data suitable for maintenance and survey planning.",
     "desc": "Marine inspection support for hulls, tanks, structures and submerged components with condition data suitable for maintenance and survey planning. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "https://iaisindia.com/wp-content/uploads/2022/06/Marine-NDT-Inspection-and-UTM-Survey-Company-11.jpeg",
+    "img": "/assets/Images/stock/storage-tanks.jpg",
     "tags": [
       "IBR"
     ],
@@ -1889,7 +1889,7 @@ const IAIS_SERVICES = [
     "title": "Shutdown and Turnaround Services",
     "short": "Shutdown and Turnaround Services support for industrial projects in the UAE and GCC, delivered as a defined field or engineering scope with traceable inspection documentation.",
     "desc": "Shutdown and Turnaround Services support for industrial projects in the UAE and GCC, delivered as a defined field or engineering scope with traceable inspection documentation. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "assets/Images/modern-industrial-inspection-lab.png",
+    "img": "/assets/Images/stock/asset-integrity.jpg",
     "tags": [
       "INSPECTION",
       "IAIS UAE"
@@ -1921,7 +1921,7 @@ const IAIS_SERVICES = [
     "title": "Tank Inspection and Maintenance",
     "short": "Tank Inspection and Maintenance support for industrial projects in the UAE and GCC, delivered as a defined field or engineering scope with traceable inspection documentation.",
     "desc": "Tank Inspection and Maintenance support for industrial projects in the UAE and GCC, delivered as a defined field or engineering scope with traceable inspection documentation. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "assets/Images/modern-industrial-inspection-lab.png",
+    "img": "/assets/Images/stock/storage-tanks.jpg",
     "tags": [
       "INSPECTION",
       "IAIS UAE"
@@ -1953,7 +1953,7 @@ const IAIS_SERVICES = [
     "title": "Third Party inspection",
     "short": "Independent third-party inspection support for vendor, fabrication, construction and project quality activities with traceable reporting.",
     "desc": "Independent third-party inspection support for vendor, fabrication, construction and project quality activities with traceable reporting. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "assets/Images/modern-industrial-inspection-lab.png",
+    "img": "/assets/Images/unique-subpages/services--third-party-inspection.webp",
     "tags": [
       "INSPECTION",
       "IAIS UAE"
@@ -1985,7 +1985,7 @@ const IAIS_SERVICES = [
     "title": "Tube Inspections",
     "short": "Tube Inspections support for industrial projects in the UAE and GCC, delivered as a defined field or engineering scope with traceable inspection documentation.",
     "desc": "Tube Inspections support for industrial projects in the UAE and GCC, delivered as a defined field or engineering scope with traceable inspection documentation. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "assets/Images/modern-industrial-inspection-lab.png",
+    "img": "/assets/Images/stock/heat-exchanger-tubes.jpg",
     "tags": [
       "INSPECTION",
       "IAIS UAE"
@@ -2017,7 +2017,7 @@ const IAIS_SERVICES = [
     "title": "Underwater Inspections and Maintenance",
     "short": "Marine inspection support for hulls, tanks, structures and submerged components with condition data suitable for maintenance and survey planning.",
     "desc": "Marine inspection support for hulls, tanks, structures and submerged components with condition data suitable for maintenance and survey planning. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "https://iaisindia.com/wp-content/uploads/2022/06/Marine-NDT-Inspection-and-UTM-Survey-Company-11.jpeg",
+    "img": "/assets/Images/stock/marine-drydock.jpg",
     "tags": [
       "UNDERWATER"
     ],
@@ -2048,7 +2048,7 @@ const IAIS_SERVICES = [
     "title": "Wind Turbine Inspections and Maintenance",
     "short": "Wind Turbine Inspections and Maintenance support for industrial projects in the UAE and GCC, delivered as a defined field or engineering scope with traceable inspection documentation.",
     "desc": "Wind Turbine Inspections and Maintenance support for industrial projects in the UAE and GCC, delivered as a defined field or engineering scope with traceable inspection documentation. IAIS UAE can integrate this service into fabrication inspection, plant maintenance, shutdown, integrity and project-quality scopes. The final inspection method, coverage, equipment and reporting format are confirmed against the actual asset and client requirement. For UAE and GCC projects, this service can also be coordinated with complementary NDT, access, thermal-treatment, materials or engineering support where a multi-discipline scope is required.",
-    "img": "https://images.unsplash.com/photo-1466611653911-95081537e5b7?q=80&w=1600&auto=format&fit=crop",
+    "img": "/assets/Images/stock/renewable-energy.jpg",
     "tags": [
       "INSPECTION",
       "IAIS UAE"

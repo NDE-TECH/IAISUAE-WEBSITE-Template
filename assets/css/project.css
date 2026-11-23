@@ -268,7 +268,7 @@ button,input {
   align-items:flex-end;
   padding:185px 0 78px;
   color:#fff;
-  background:url('https://images.unsplash.com/photo-1516937941344-00b4e0337589?q=88&w=1900&auto=format&fit=crop') center/cover
+  background:url('../Images/seo/asset-hero.webp') center/cover
 }
 
 .hero-overlay {
@@ -1747,4 +1747,15 @@ button,input {
     height:44px;
   }
 
+}
+
+
+/* IAIS 2026-11 full-detail image display fix */
+.project-media img[src*="/unique-subpages/"] {
+  display:block !important;
+  width:100% !important;
+  height:auto !important;
+  max-height:none !important;
+  object-fit:contain !important;
+  object-position:center !important;
 }
